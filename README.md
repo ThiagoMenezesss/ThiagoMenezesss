@@ -1,16 +1,18 @@
-## Hi there 👋
+# Thiago Menezes
+### Back-End & DevOps
+Estudante de Análise e Desenvolvimento de Sistemas em formação, atuando com desenvolvimento de aplicações, automação de processos, containers e infraestrutura, com foco em boas práticas de engenharia de software.
 
-<!--
-**ThiagoMenezesss/ThiagoMenezesss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mim
+- Desenvolvimento back-end, DevOps e arquitetura de sistemas
+- Cloud, orquestração de containers, dados e integração com IA
+- Resolução de problemas com automação, scripts e ferramentas próprias
+- Estruturação de sistemas confiáveis, testáveis e prontos para produção
 
-Here are some ideas to get you started:
+## Tecnologias & Ferramentas
+<img src="https://skillicons.dev/icons?i=py,go,docker,kubernetes,aws,terraform,postgres,redis,prometheus,grafana" alt="Tecnologias e Ferramentas" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Principais competências
+- Desenvolvimento de APIs, CLIs e serviços back-end em Python e Go
+- Containerização, automação de deploys e orquestração de aplicações
+- Infraestrutura em nuvem, IaC e integração contínua
+- Modelagem de dados, cache e observabilidade (métricas, logs e alertas)
